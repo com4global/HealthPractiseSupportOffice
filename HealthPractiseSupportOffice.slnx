@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="HealthPractiseSupportOffice.IntegrationTests/HealthPractiseSupportOffice.IntegrationTests.csproj" />
+  <Project Path="HealthPractiseSupportOffice/HealthPractiseSupportOffice.csproj" />
+</Solution>

@@ -1,0 +1,27 @@
+@HealthPractiseSupportOffice_HostAddress = https://localhost:7217
+@AccessToken = replace-with-an-access-token-issued-by-your-identity-provider
+
+GET {{HealthPractiseSupportOffice_HostAddress}}/api/v1/products?page=1&pageSize=20
+Authorization: Bearer {{AccessToken}}
+Accept: application/json
+
+###
+
+GET {{HealthPractiseSupportOffice_HostAddress}}/api/v1/products/{{productId}}
+Authorization: Bearer {{AccessToken}}
+Accept: application/json
+
+###
+
+POST {{HealthPractiseSupportOffice_HostAddress}}/api/v1/products
+Authorization: Bearer {{AccessToken}}
+Content-Type: application/json
+
+{
+  "sku": "SKU-1001",
+  "name": "Example product",
+  "description": "A starter product",
+  "price": 19.95
+}
+
+###
